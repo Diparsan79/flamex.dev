@@ -1,9 +1,9 @@
 {
   "lastfm": {
-    "track": "Tum Se Tum Tak",
-    "artist": "Niyam",
-    "url": "https://www.last.fm/music/Niyam/_/Tum+Se+Tum+Tak",
-    "nowplaying": true
+    "track": "Vaaroon",
+    "artist": "Anand Bhaskar",
+    "url": "https://www.last.fm/music/Anand+Bhaskar/_/Vaaroon",
+    "nowplaying": false
   },
   "letterboxd": {
     "title": "The Maze Runner",
@@ -11,5 +11,5 @@
     "rating": "4.0",
     "url": "https://letterboxd.com/flamexgod/film/the-maze-runner/"
   },
-  "updated": "2026-11-27T14:38:52Z"
+  "updated": "2026-11-27T23:11:09Z"
 }
